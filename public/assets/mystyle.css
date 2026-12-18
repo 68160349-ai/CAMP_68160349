@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Emblema+One&display=swap');
+body{
+    font-family: "Emblema One", system-ui;
+}
+h1 {
+        color: rgb(51, 255, 0);
+}
+h1:hover {
+        color: rgb(0, 38, 253);
+}
+.col{
+    font-weight: bolder;
+}

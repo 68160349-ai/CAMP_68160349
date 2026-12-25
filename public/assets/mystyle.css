@@ -1,13 +1,35 @@
 @import url('https://fonts.googleapis.com/css2?family=Emblema+One&display=swap');
-body{
-    font-family: "Emblema One", system-ui;
+
+body {
+    font-family: "Oswald", sans-serif;
+    background-image: url("https://preview.redd.it/cool-desktop-wallpaper-1920x1080-4k-and-8k-avaliable-v0-m4h2hhjze8w71.png?width=1080&crop=smart&auto=webp&s=505f8feeceab4a2146cacc478e98cdac8886f440");
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
+
+
 h1 {
-        color: rgb(51, 255, 0);
+    color: rgb(238, 255, 0);
 }
+
 h1:hover {
-        color: rgb(0, 38, 253);
+    color: rgb(194, 0, 253);
 }
-.col{
+
+.col {
     font-weight: bolder;
+}
+
+
+.form-box {
+    background-color: rgba(141, 141, 141, 0.603);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    padding: 25px 40px;
+    width: 600px;
+    max-width: 85%;
+    margin: 30px auto;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
 }
